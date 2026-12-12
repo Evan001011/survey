@@ -2,60 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Research Survey</title>
-    <style>
-      body {
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-        background-color: #f8f9fa;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        height: 100vh;
-        margin: 0;
-      }
-      .card {
-        background: #ffffff;
-        padding: 36px 28px;
-        border-radius: 12px;
-        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
-        text-align: center;
-        max-width: 400px;
-        width: 90%;
-      }
-      h2 {
-        margin-top: 0;
-        color: #202124;
-        font-size: 20px;
-      }
-      p {
-        color: #5f6368;
-        font-size: 15px;
-        line-height: 1.5;
-        margin-bottom: 24px;
-      }
-      a.btn {
-        display: inline-block;
-        background-color: #1a73e8;
-        color: #ffffff;
-        text-decoration: none;
-        padding: 12px 28px;
-        border-radius: 8px;
-        font-weight: 600;
-        font-size: 16px;
-      }
-      a.btn:hover {
-        background-color: #1557b0;
-      }
-    </style>
-  </head>
-  <body>
-    <div class="card">
-      <h2>Research Survey</h2>
-      <p>Redirecting you to your assigned survey form...</p>
-      <a id="surveyLink" class="btn" href="#">Start Survey</a>
-    </div>
-
+    <title>Redirecting...</title>
     <script>
       var forms = [
         "https://docs.google.com/forms/d/e/1FAIpQLSf3FWku6Ppli6ngA0cWfvw3-Y4c54UEnSVBv8W38buBsd8f8w/viewform",
@@ -66,9 +13,8 @@
         "https://docs.google.com/forms/d/e/1FAIpQLSepvUoW69QdK_FSak1qp43m0rZWVJ5c7vjEZ2SEK_4EMw0HJg/viewform",
         "https://docs.google.com/forms/d/e/1FAIpQLScorMlZ36ljc_c0RvVQMz_WIGOFbtSgSCWXY5LdaXLWl-5lbw/viewform"
       ];
-      var randomForm = forms[Math.floor(Math.random() * forms.length)];
-      document.getElementById("surveyLink").href = randomForm;
-      window.location.replace(randomForm);
+      window.location.replace(forms[Math.floor(Math.random() * forms.length)]);
     </script>
-  </body>
+  </head>
+  <body></body>
 </html>
